@@ -93,7 +93,6 @@ export default function App() {
           </tbody>
         </table>
       )}
-      <footer>Built with React, Node.js and Express by Karishma Pal</footer>
     </main>
   );
 }
